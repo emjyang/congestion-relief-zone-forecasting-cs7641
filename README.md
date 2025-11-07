@@ -8,6 +8,30 @@ congestion relief zone forecasting using supervised and unsupervised learning mo
 
 CS 7641 Group 30 Final Project
 
+
+## Midterm Report Directory Explanation
+/notebooks/: Jupyter notebooks used for data cleaning, processing, and model building  
+/notebooks/EY_0_subway_data: Pulling subway data from NYC website
+/notebooks/Data cleaning traffic: Pulling traffic data for Congestion Relief Zone
+/notebooks/EY_1_EDA: Exploratory data analysis to check for nulls, etc
+/notebooks/EY_2_data_cleaning: Initial data cleaning attempt for subway data
+/notebooks/EY_3_reformatting_data: Reformatting cleaned subway data to join with traffic data
+/notebooks/EY_4_feature_reduction: Feature engineering on subway/traffic data
+/notebooks/data_cleaning_fixed: After realizing missing column from data cleaning, redid cleaning
+/notebooks/at_pca_model: Feature reduction using PCA
+/notebooks/M1_visuals: Initial Model 1 visualizations
+/notebooks/M1_visuals_fixed: Updated Model 1 visualizations
+/notebooks/dbscan: DBSCAN model
+/notebooks/dbscan (1): Iteration of DBSCAN model
+/notebooks/hdbscan: HDBSCAN model
+/notebooks/hdbscan_visuals: HDBSCAN visualizations
+/notebooks/clustering_fixed: Fixed clustering model
+/notebooks/Multi Output Random Forest: multi-output random forest regression model
+/notebooks/random_forest_for_entries: Random Forest model just for entries
+/notebooks/random_forest_fixed:  updated random forest model
+/notebooks/ML: HDBSCAN + PCA visualizations
+/notebooks/Model2_visuals: Model 2 visualizations
+
 ## Project Organization
 
 ```
