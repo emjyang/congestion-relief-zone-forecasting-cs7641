@@ -8,29 +8,29 @@ congestion relief zone forecasting using supervised and unsupervised learning mo
 CS 7641 Group 30 Final Project
 
 ## Midterm Report Directory Explanation
-/notebooks/: All Jupyter notebooks used for data cleaning, model building, and visualization  
-> /notebooks/EY_0_subway_data: Download NYC subway data
-> /notebooks/EY_1_EDA: Basic EDA on subway data (to check for nulls, etc.)
-> /notebooks/EY_2_data_cleaning: Clean and format subway data
-> /notebooks/data_cleaning_fixed: Encode and join CRZ and subway data
-> /notebooks/clustering_fixed: Current FAMD + HDBSCAN clustering pipeline
-> /notebooks/random_forest_fixed: Current Random Forest time series model
+> /notebooks/: All Jupyter notebooks used for data cleaning, model building, and visualization  
+> > /notebooks/EY_0_subway_data: Download NYC subway data
+> > /notebooks/EY_1_EDA: Basic EDA on subway data (to check for nulls, etc.)
+> > /notebooks/EY_2_data_cleaning: Clean and format subway data
+> > /notebooks/data_cleaning_fixed: Encode and join CRZ and subway data
+> > /notebooks/clustering_fixed: Current FAMD + HDBSCAN clustering pipeline
+> > /notebooks/random_forest_fixed: Current Random Forest time series model
 > > /notebooks/M1_visuals_fixed: Current HDBSCAN visualizations
-> /notebooks/Model2_visuals: Current Random Forest visualizations
-> 
-> /notebooks/oldfiles: Earlier iterations of models and visualizations
-> > /notebooks/oldfiles/Data cleaning traffic: Initial attempt at encoding CRZ data
-> > /notebooks/oldfiles/EY_3_reformatting_data: Initial attempt at joining subway and traffic data
-> > /notebooks/oldfiles/EY_4_feature_reduction: Initial attempt at encoding joined dataset
-> > /notebooks/oldfiles/at_pca_model: Initial attempt at feature reduction using PCA
-> > /notebooks/oldfiles/dbscan: Initial attempt at DBSCAN/HDBSCAN clustering
-> > /notebooks/oldfiles/dbscan (1): Another pass at DBSCAN/HDBSCAN clustering
-> > /notebooks/hdbscan: Another pass at HDBSCAN clustering
-> > /notebooks/random_forest_for_entries: Initial attempt at random forest model for only entries
-> > /notebooks/Multi Output Random Forest: Another attempt at random forest model with multi-output
-> > /notebooks/oldfiles/ML: Earlier clustering visualizations using first set of results 
-> > /notebooks/oldfiles/M1_visuals: Earlier clustering visualizations using another set of old results 
-> > /notebooks/oldfiles/hdbscan_visuals: Earlier visualizations using another set of old results
+> > /notebooks/Model2_visuals: Current Random Forest visualizations
+> >
+> > /notebooks/oldfiles: Earlier iterations of models and visualizations
+> > > /notebooks/oldfiles/Data cleaning traffic: Initial attempt at encoding CRZ data
+> > > /notebooks/oldfiles/EY_3_reformatting_data: Initial attempt at joining subway and traffic data
+> > > /notebooks/oldfiles/EY_4_feature_reduction: Initial attempt at encoding joined dataset
+> > > /notebooks/oldfiles/at_pca_model: Initial attempt at feature reduction using PCA
+> > > /notebooks/oldfiles/dbscan: Initial attempt at DBSCAN/HDBSCAN clustering
+> > > /notebooks/oldfiles/dbscan (1): Another pass at DBSCAN/HDBSCAN clustering
+> > > /notebooks/hdbscan: Another pass at HDBSCAN clustering
+> > > /notebooks/random_forest_for_entries: Initial attempt at random forest model for only entries
+> > > /notebooks/Multi Output Random Forest: Another attempt at random forest model with multi-output
+> > > /notebooks/oldfiles/ML: Earlier clustering visualizations using first set of results 
+> > > /notebooks/oldfiles/M1_visuals: Earlier clustering visualizations using another set of old results 
+> > > /notebooks/oldfiles/hdbscan_visuals: Earlier visualizations using another set of old results
 
 ## Cookie Cutter Project Organization
 
