@@ -14,10 +14,19 @@ CS 7641 Group 30 Project
     - /notebooks/EY_1_EDA: Basic EDA on subway data (to check for nulls, etc.)
     - /notebooks/EY_2_data_cleaning: Clean and format subway data
     - /notebooks/data_cleaning_fixed: Encode and join CRZ and subway data
-    - /notebooks/clustering_fixed: Current FAMD + HDBSCAN clustering pipeline
-    - /notebooks/random_forest_fixed: Current Random Forest time series model
-    - /notebooks/M1_visuals_fixed: Current HDBSCAN visualizations
-    - /notebooks/Model2_visuals: Current Random Forest visualizations
+    - /notebooks/clustering_new_hyperparams: Current FAMD + HDBSCAN clustering pipeline with updated hyperparameters
+    - /notebooks/random_forest_fixed: Current Random Forest model pipeline
+    - /notebooks/xgb_fixed: Current XGB model pipeline
+    - /notebooks/clustering_final_visuals: New HDBSCAN visualizations
+    - /notebooks/random_forest_final_graph_visuals: New Random Forest graph visualizations
+    - /notebooks/random_forest_midpoint_graph_visuals: Previous Random Forest graph visualizations, with updated titles
+    - /notebooks/rf_final_visuals_with_weights: Contains new Random Forest model feature importance charts
+    - /notebooks/xgb_final_graph_visuals: XGB graph visualizations
+    - /notebooks/xgb_final_visuals_with_weights: Contains XGB model feature importance charts
+    - /notebooks/midpoint: Visualizations and models from midpoint report
+        - /notebooks/midpoint/M1_visuals_fixed: HDBSCAN visualizations from midpoint report
+        - /notebooks/midpoint/M2_visuals: Random Forest visualizations from midpoint report
+        - /notebooks/clustering_fixed: FAMD + HDBSCAN clustering pipeline from midpoint report
     - /notebooks/oldfiles: Earlier iterations of models and visualizations
         - /notebooks/oldfiles/Data cleaning traffic: Initial attempt at encoding CRZ data
         - /notebooks/oldfiles/EY_3_reformatting_data: Initial attempt at joining subway and traffic data
@@ -31,6 +40,7 @@ CS 7641 Group 30 Project
         - /notebooks/oldfiles/ML: Earlier clustering visualizations using first set of results 
         - /notebooks/oldfiles/M1_visuals: Earlier clustering visualizations using another set of old results 
         - /notebooks/oldfiles/hdbscan_visuals: Earlier visualizations using another set of old results
+        - /notebooks/oldfiles/XGB_regression: First attempt at XGB model
 ```
 
 ## Cookie Cutter Project Organization
